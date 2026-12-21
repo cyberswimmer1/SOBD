@@ -2,3 +2,5 @@ ecommerce-behavior-data-from-multi-category-store.zip
 data
 .venv
 spark-warehouse
+streaming-data.csv
+data_2
